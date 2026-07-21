@@ -1,128 +1,160 @@
 # Hi, I'm Dat Hoang 👋
 
-Backend Engineer focusing on building reliable and scalable backend systems.
+## Backend Engineer
 
-I work mainly with Java/Spring Boot and have experience designing RESTful APIs, microservices, and distributed systems.
+I am a Java Backend Developer focusing on building backend systems with Spring Boot.
 
-Currently exploring Golang for building high-performance backend services and cloud-native applications.
+My work focuses on designing RESTful APIs, developing business logic, optimizing database operations, and building reliable backend services.
 
-
-## 🛠 Tech Stack
-
-**Languages**
-
-Java · Golang · SQL
+Currently, I am deepening my knowledge in distributed systems, event-driven architecture, and designing backend systems that can handle real-world production scenarios.
 
 
-**Backend**
+## 🛠 Technical Skills
 
-Spring Boot · Spring Security · Hibernate · JPA · QueryDSL · REST API
+### Programming Language
 
-
-**Database & Storage**
-
-MySQL · PostgreSQL · Oracle · Redis
+- Java
 
 
-**Distributed Systems**
+### Backend Development
 
-Kafka · RabbitMQ · Event-driven Architecture · Distributed Lock · Cache Strategy
-
-
-**Infrastructure**
-
-Docker · Linux · AWS · GitHub Actions
-
-
-## 💻 Engineering Experience
-
-### Enterprise Backend Systems
-
-Worked on backend services for enterprise applications:
-
-- Designed and developed RESTful APIs for web and mobile clients
-- Built business workflows and optimized database operations
-- Implemented authentication, authorization, and security mechanisms
-- Improved system performance with caching and asynchronous processing
+- Spring Boot
+- Spring MVC
+- Spring Security
+- Hibernate / JPA
+- QueryDSL
+- RESTful API
+- JWT Authentication
 
 
-### Selected Projects
+### Database
 
-
-### 🏢 Employee Management Platform
-
-A management system for handling employee information and internal operations.
-
-Highlights:
-
-- Designed backend architecture and REST APIs
-- Implemented complex searching and filtering using QueryDSL
-- Integrated document processing and AI-based CV analysis
-- Improved performance using Redis caching
-
-
-Stack:
-
-Java · Spring Boot · MySQL · Redis · Docker
-
-
----
-
-
-### 🎓 Learning Management System
-
-An online learning and examination platform.
-
-Highlights:
-
-- Designed course and examination workflows
-- Implemented automatic grading and randomized exam generation
-- Optimized database queries for concurrent users
-
-
-Stack:
-
-Java · Spring Boot · Oracle · Redis
-
-
----
-
-
-### ⚡ Event-driven Microservices System
-
-A distributed system demonstrating asynchronous communication.
-
-Highlights:
-
-- Designed service-to-service communication
-- Implemented Kafka-based event processing
-- Applied idempotency handling and retry mechanisms
-
-
-Stack:
-
-Spring Boot · Kafka · PostgreSQL · Docker
-
-
-## 🌱 Currently Learning
-
-- Golang backend development
-- System Design
-- Kubernetes
-- Cloud Native Architecture
-
-
-## 📚 Knowledge Sharing
-
-I document my learning about:
-
-- Kafka
+- MySQL
+- PostgreSQL
+- Oracle Database
 - Redis
-- Microservices
+
+
+### Distributed System
+
+- Apache Kafka
+- RabbitMQ
+- Event-driven Architecture
+- Message Queue
+- Idempotency Handling
+- Distributed Lock
+- Cache Strategy
+- Retry Mechanism
+- Dead Letter Queue
+
+
+### Tools & Infrastructure
+
+- Git
+- Docker
+- Linux
+- Maven
+- Gradle
+- Postman
+
+
+## 💼 Experience & Projects
+
+
+## 🏢 Employee Management System
+
+Enterprise employee management platform supporting internal company operations.
+
+### Responsibilities
+
+- Developed backend services using Java Spring Boot
+- Designed and implemented RESTful APIs
+- Built business logic for employee management workflows
+- Optimized database queries and data access layer
+- Applied QueryDSL for dynamic searching and filtering
+- Integrated document processing for CV information extraction
+- Worked with AI integration for CV analysis
+
+
+### Technologies
+
+Java · Spring Boot · Hibernate · QueryDSL · MySQL · Redis · Docker
+
+
+---
+
+
+## 🎓 Learning Management System (LMS)
+
+An online learning and examination management platform.
+
+### Responsibilities
+
+- Developed backend modules for course and examination management
+- Designed APIs for learning and assessment workflows
+- Implemented automatic grading logic
+- Supported randomized question generation
+- Improved query performance for large datasets
+
+
+### Technologies
+
+Java · Spring Boot · Oracle Database · Redis
+
+
+---
+
+
+## ⚡ Kafka Event-driven System
+
+A backend system demonstrating asynchronous communication and message processing.
+
+### Learning & Implementation
+
+- Producer / Consumer communication
+- Topic and Partition management
+- Consumer Group handling
+- Offset management
+- Message delivery strategies
+- Retry mechanism
+- Dead Letter Queue (DLQ)
+- Idempotent message processing
+- Handling happy path and unhappy path scenarios
+
+
+### Technologies
+
+Java · Spring Boot · Apache Kafka · PostgreSQL · Docker
+
+
+---
+
+
+## 📚 Currently Learning
+
+- Advanced Kafka concepts
+- Distributed System Design
+- Microservices Architecture
+- High Availability System Design
 - Database Optimization
-- System Design
+- Backend Performance Tuning
 
 
-## Contact
+## 📌 Engineering Interests
 
-GitHub: @dathoangdev3-dev
+- Building scalable backend systems
+- Designing reliable distributed services
+- Improving application performance
+- Understanding how production systems handle failures
+
+
+## 📫 Contact
+
+Email:
+dathoang.dev3@gmail.com
+
+Phone:
++84 974 980 297
+
+GitHub:
+https://github.com/dathoangdev3-dev
