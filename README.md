@@ -1,190 +1,128 @@
-# Hi 👋 I'm Hoang Dat
+# Hi, I'm Dat Hoang 👋
 
-## 👨‍💻 About Me
+Backend Engineer focusing on building reliable and scalable backend systems.
 
-I'm a Backend Engineer with experience in designing and developing scalable backend systems.
+I work mainly with Java/Spring Boot and have experience designing RESTful APIs, microservices, and distributed systems.
 
-I mainly work with Java ecosystem and Spring Boot, focusing on building RESTful APIs, microservices architecture, distributed systems, and high-performance backend services.
-
-Recently, I have been expanding my knowledge and experience with Golang to build lightweight, efficient, and scalable backend services.
-
-I have experience working with:
-
-- Backend service development
-- Database design and optimization
-- Microservices architecture
-- Event-driven architecture
-- API integration
-- Authentication & Authorization
-- Performance optimization
-- Cloud-native applications
+Currently exploring Golang for building high-performance backend services and cloud-native applications.
 
 
-## 💼 Professional Experience
+## 🛠 Tech Stack
 
-### Backend Developer
+**Languages**
 
-I have participated in developing enterprise-level systems including:
-
-
-### 🏢 Human Resource Management CMS
-
-An enterprise CMS platform for managing employee information and internal company operations.
-
-Responsibilities:
-
-- Developed backend services using Java Spring Boot
-- Designed RESTful APIs for frontend and mobile applications
-- Implemented authentication and authorization using JWT
-- Designed database schema and optimized SQL queries
-- Integrated Apache Tika for CV/document processing
-- Integrated AI services for CV analysis and information extraction
-- Applied caching strategies using Redis
+Java · Golang · SQL
 
 
-Technologies:
+**Backend**
 
-- Java
-- Spring Boot
-- Hibernate / JPA
-- QueryDSL
-- MySQL
-- Redis
-- Docker
+Spring Boot · Spring Security · Hibernate · JPA · QueryDSL · REST API
 
 
----
+**Database & Storage**
 
-### 🎓 Learning Management System (LMS)
-
-An online learning and examination management platform.
-
-Features:
-
-- Course management
-- Online examination
-- Question bank management
-- Automatic grading system
-- Randomized exam generation
-- Student management
+MySQL · PostgreSQL · Oracle · Redis
 
 
-Responsibilities:
+**Distributed Systems**
 
-- Designed business workflows
-- Developed APIs for learning and examination modules
-- Optimized database queries
-- Handled high concurrent access during exams
-- Designed scalable backend services
+Kafka · RabbitMQ · Event-driven Architecture · Distributed Lock · Cache Strategy
 
 
-Technologies:
+**Infrastructure**
 
-- Java
-- Spring Boot
-- Oracle Database
-- Redis
-- Kafka
+Docker · Linux · AWS · GitHub Actions
+
+
+## 💻 Engineering Experience
+
+### Enterprise Backend Systems
+
+Worked on backend services for enterprise applications:
+
+- Designed and developed RESTful APIs for web and mobile clients
+- Built business workflows and optimized database operations
+- Implemented authentication, authorization, and security mechanisms
+- Improved system performance with caching and asynchronous processing
+
+
+### Selected Projects
+
+
+### 🏢 Employee Management Platform
+
+A management system for handling employee information and internal operations.
+
+Highlights:
+
+- Designed backend architecture and REST APIs
+- Implemented complex searching and filtering using QueryDSL
+- Integrated document processing and AI-based CV analysis
+- Improved performance using Redis caching
+
+
+Stack:
+
+Java · Spring Boot · MySQL · Redis · Docker
 
 
 ---
 
-### 🚕 Service Booking / Transaction System
 
-A distributed backend system supporting real-time operations.
+### 🎓 Learning Management System
 
-Responsibilities:
+An online learning and examination platform.
 
-- Designed transaction processing workflows
-- Developed backend APIs
-- Implemented asynchronous processing with Kafka
-- Applied idempotency mechanism to prevent duplicate transactions
-- Improved system reliability using message queues
+Highlights:
+
+- Designed course and examination workflows
+- Implemented automatic grading and randomized exam generation
+- Optimized database queries for concurrent users
 
 
-Technologies:
+Stack:
 
-- Java
-- Spring Boot
-- Kafka
-- Redis
-- PostgreSQL
+Java · Spring Boot · Oracle · Redis
 
 
 ---
 
-## 🚀 Technical Skills
+
+### ⚡ Event-driven Microservices System
+
+A distributed system demonstrating asynchronous communication.
+
+Highlights:
+
+- Designed service-to-service communication
+- Implemented Kafka-based event processing
+- Applied idempotency handling and retry mechanisms
 
 
-### Backend
+Stack:
 
-- Java
-- Spring Boot
-- Golang
-- RESTful API
-- Microservices
-- Spring Security
-- Hibernate
-- JPA
-- QueryDSL
+Spring Boot · Kafka · PostgreSQL · Docker
 
 
-### Database
-
-- MySQL
-- PostgreSQL
-- Oracle
-- Redis
-
-
-### Distributed Systems
-
-- Kafka
-- RabbitMQ
-- Event Driven Architecture
-- Message Queue
-- Distributed Lock
-- Cache Strategy
-
-
-### DevOps & Tools
-
-- Docker
-- Linux
-- Git
-- GitHub Actions
-- AWS
-
-
-## 🏗 Currently Learning
+## 🌱 Currently Learning
 
 - Golang backend development
 - System Design
-- Cloud Native Architecture
 - Kubernetes
-- High performance distributed systems
+- Cloud Native Architecture
 
 
-## 📌 Featured Projects
+## 📚 Knowledge Sharing
 
-### Java Projects
+I document my learning about:
 
-- Employee Management System
-- Learning Management System
-- Microservices Architecture Demo
-- Kafka Event Driven System
-- Redis Cache Optimization
-
-
-### Golang Projects
-
-- RESTful API Service with Go
-- Authentication Service using Go
-- High-performance backend service
-- Microservices using Go
+- Kafka
+- Redis
+- Microservices
+- Database Optimization
+- System Design
 
 
-## 📫 Contact
+## Contact
 
-GitHub:
-https://github.com/dathoangdev3-dev
+GitHub: @dathoangdev3-dev
